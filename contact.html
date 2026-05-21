@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato | Amanda Ferreira</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <a class="brand" href="index.html">Amanda Ferreira</a>
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="about.html">Sobre</a></li>
+          <li><a href="resume.html">Currículo</a></li>
+          <li><a href="help.html">Ajuda</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section-card">
+      <h2>Falta pouco...</h2>
+      <p>Vamos bater um papo? Podemos marcar uma video chamada ou trocar ideias sobre seu projeto.</p>
+    </section>
+
+    <section class="section-card">
+      <form action="https://formsubmit.co/seuemail@exemplo.com" method="POST" aria-label="Formulário de contato">
+        <input type="hidden" name="_subject" value="Nova mensagem do portfólio">
+        <input type="hidden" name="_captcha" value="false">
+
+        <label for="name">Nome *</label>
+        <input type="text" id="name" name="name" placeholder="Seu nome completo" required>
+
+        <label for="email">Seu e-mail *</label>
+        <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+
+        <label for="subject">Assunto *</label>
+        <input type="text" id="subject" name="subject" placeholder="Motivo da mensagem" required>
+
+        <label for="message">Mensagem *</label>
+        <textarea id="message" name="message" placeholder="Escreva sua mensagem aqui" required></textarea>
+
+        <input type="submit" value="Enviar">
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>Formulário protótipo com foco em clareza, ordenação visual e experiência de envio simples.</p>
+    </div>
+  </footer>
+</body>
+</html>
